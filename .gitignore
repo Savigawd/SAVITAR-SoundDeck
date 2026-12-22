@@ -1,0 +1,11 @@
+SAVITAR-SoundDeck.exe
+*.pdb
+*.obj
+*.user
+*.suo
+*.tmp
+*.log
+sounddeck-diagnostics.txt
+bin/
+obj/
+.vs/
